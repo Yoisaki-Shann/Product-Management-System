@@ -2,6 +2,8 @@
 
 A Next.js product management application with authentication, product CRUD operations, profile avatars, charts, Redis-powered homepage content, and PocketBase storage.
 
+> **Note:** This project was created as university coursework and built with AI assistance.
+
 ## Features
 
 - User registration and login
