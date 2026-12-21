@@ -1,0 +1,15 @@
+node_modules
+.env
+.env.local
+.env.*.local
+test-results
+playwright-report
+.next
+/tsconfig.tsbuildinfo
+/public/Image-1.jpg
+
+pb_data
+pocketbase
+pocketbase.exe
+AGENTS.md
+*.zip
