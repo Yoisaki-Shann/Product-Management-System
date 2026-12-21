@@ -2,8 +2,6 @@
 
 A Next.js product management application with authentication, product CRUD operations, profile avatars, charts, Redis-powered homepage content, and PocketBase storage.
 
-> **Note:** This project was created as university coursework and built with AI assistance.
-
 ## Features
 
 - User registration and login
@@ -124,3 +122,7 @@ npm run start
 ## Environment variables
 
 See `.env.example` for the required PocketBase and Redis variables. The homepage Cloudinary image is configured in `app/page.tsx`; no Cloudinary API secret is required to display it.
+
+---
+
+> **Note:** This project was created as university coursework and built with AI assistance.
